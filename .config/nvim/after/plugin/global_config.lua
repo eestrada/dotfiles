@@ -851,12 +851,14 @@ local function treesitter_setup()
   if vim.fn.executable('tree-sitter') == 1 then
     require('nvim-treesitter').install({
       'bash',
+      'c',
       'dockerfile',
       'git_config',
       'git_rebase',
       'gitattributes',
       'gitcommit',
       'gitignore',
+      'hcl',
       'html',
       'java',
       'javascript',
@@ -864,6 +866,8 @@ local function treesitter_setup()
       'json5',
       'kotlin',
       'lua',
+      'markdown',
+      'markdown_inline',
       'python',
       'ruby',
       'ssh_config',
