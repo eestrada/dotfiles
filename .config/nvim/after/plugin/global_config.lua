@@ -876,7 +876,7 @@ local function treesitter_setup()
     })
   end
 
-  vim.api.nvim_create_autocmd('BufEnter', {
+  vim.api.nvim_create_autocmd('BufReadPost', {
     callback = function(args)
       local lang = vim.treesitter.language.get_lang(vim.bo[args.buf].filetype)
       if lang and vim.treesitter.language.add(lang) then
