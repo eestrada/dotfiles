@@ -1,14 +1,19 @@
 # files to ignore at all levels
+*.log
 *.un~
 .DS_Store
 .idea
 .pulse-cookie
 .sonarlint/telemetry/vscode/usage
 .sudo_as_admin_successful
+/workplace/
 adobeconnectapp.log
+jcef_*.log
+zscaler-root.crt
 
 # hidden files to ignore at top level
 /*.hprof
+/.*.png
 /.*history
 /.CFUserTextEncoding
 /.ICEauthority
@@ -26,17 +31,20 @@ adobeconnectapp.log
 /.bashrc-local*
 /.bashrc_local*
 /.bun/
+/.bun/
 /.bundle
 /.cache
 /.cdk
 /.claude.json*
 /.claude/
+/.clio/
 /.config/*
 /.conky/
 /.copilot/
 /.cshrc
 /.cups
 /.dbus
+/.disco/
 /.dlv
 /.dmrc
 /.docker
@@ -52,10 +60,12 @@ adobeconnectapp.log
 /.fossil
 /.gem
 /.git-for-windows-updater
+/.git/
 /.gitconfig
 /.gitignore_global
 /.gkrellm2/
 /.gnupg
+/.got/
 /.gradle/
 /.gtk-bookmarks
 /.gtkrc-2.0*
@@ -103,6 +113,7 @@ adobeconnectapp.log
 /.steam
 /.steampath
 /.steampid
+/.swiftpm/
 /.swt/
 /.terminfo
 /.terraform.d
@@ -111,9 +122,13 @@ adobeconnectapp.log
 /.tox
 /.usr/*
 /.vagrant.d
+/.vim/autoload/plug.vim
+/.vim/plugged
 /.viminfo
 /.vscode-oss
 /.vscode-server
+/.vscode-shared/
+/.vscode/extensions
 /.wget-hsts
 /.wine
 /.xsession-errors*
