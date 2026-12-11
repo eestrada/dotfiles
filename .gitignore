@@ -60,7 +60,7 @@ zscaler-root.crt
 /.fossil
 /.gem
 /.git-for-windows-updater
-/.git/
+/.git
 /.gitconfig
 /.gitignore_global
 /.gkrellm2/
