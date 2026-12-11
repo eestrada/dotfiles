@@ -30,6 +30,7 @@ zscaler-root.crt
 /.bashrc
 /.bashrc-local*
 /.bashrc_local*
+/.bitwarden-ssh-agent.sock
 /.bun/
 /.bun/
 /.bundle
@@ -59,8 +60,8 @@ zscaler-root.crt
 /.fonts/
 /.fossil
 /.gem
-/.git-for-windows-updater
 /.git
+/.git-for-windows-updater
 /.gitconfig
 /.gitignore_global
 /.gkrellm2/
@@ -108,6 +109,7 @@ zscaler-root.crt
 /.shrc
 /.shrc-local*
 /.shrc_local*
+/.sigstore/
 /.sonarlint
 /.ssh
 /.steam

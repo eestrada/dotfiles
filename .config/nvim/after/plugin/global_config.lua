@@ -449,7 +449,7 @@ local function lsp_config_setup()
   -- https://github.com/neovim/nvim-lspconfig/blob/master/doc/configs.md
   local servers = {
     'bashls',
-    'codebook',
+    -- 'codebook',
     'cssls',
     'dotls',
     'gopls',
