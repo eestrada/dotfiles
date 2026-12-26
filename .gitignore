@@ -38,6 +38,7 @@ zscaler-root.crt
 /.cdk
 /.claude.json*
 /.claude/
+/.claws-mail/
 /.clio/
 /.config/*
 /.conky/
