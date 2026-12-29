@@ -132,6 +132,11 @@ let s:cache_dir = has('nvim') ? stdpath('cache') : s:vim_dir . '/cache'
 
 " [[ Options ]] {{{1
 
+" Use the histogram diff algorithm.
+" Faster than patience,
+" but has clearer diffs than the default of Meyer's
+set diffopt+=internal,algorithm:histogram
+
 " Automatically re-read changed files without asking.
 set autoread
 
