@@ -135,7 +135,9 @@ let s:cache_dir = has('nvim') ? stdpath('cache') : s:vim_dir . '/cache'
 " Use the histogram diff algorithm.
 " Faster than patience,
 " but has clearer diffs than the default of Meyer's
-set diffopt+=internal,algorithm:histogram
+if has('nvim')
+  set diffopt+=internal,algorithm:histogram
+endif
 
 " Automatically re-read changed files without asking.
 set autoread
@@ -641,7 +643,7 @@ Plug 'https://github.com/sheerun/vim-polyglot', Cond(!exists('g:vscode'))
 Plug 'https://github.com/aklt/plantuml-syntax', Cond(!exists('g:vscode'))
 
 " polyglot does not have the latest zig changes
-Plug 'https://codeberg.org/ziglang/zig.vim', Cond(!exists('g:vscode'))
+" Plug 'https://codeberg.org/ziglang/zig.vim', Cond(!exists('g:vscode'))
 
 " Python requirements filetype
 Plug 'https://github.com/raimon49/requirements.txt.vim', Cond(!exists('g:vscode'))
@@ -696,7 +698,7 @@ Plug 'https://github.com/liuchengxu/graphviz.vim'
 Plug 'https://github.com/KabbAmine/vCoolor.vim'
 
 " Better pair matching than builtin matchit
-Plug 'https://github.com/andymass/vim-matchup'
+" Plug 'https://github.com/andymass/vim-matchup'
 
 " [[ Neovim anywhere ]] {{{2
 
